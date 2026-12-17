@@ -25,7 +25,7 @@ To understand version control and learn how to manage projects using Git and Git
 - Version tagging
 
 ## Project Status
-Practice in progress.
+Project Status: Version A
 
 
 
