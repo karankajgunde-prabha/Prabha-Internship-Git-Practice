@@ -1,0 +1,28 @@
+# Prabha Internship - Git Practice
+
+## About
+This repository is created for practicing Git and GitHub.
+
+## Objective
+To understand version control and learn how to manage projects using Git and GitHub.
+
+## Tools Used
+- Git
+- GitHub
+- Visual Studio Code
+- PowerShell
+
+## Learning Topics
+- Repository creation
+- Cloning
+- Staging and committing
+- Pushing changes
+- Branching
+- Pull requests
+- Merging
+- Merge conflict resolution
+- Stashing
+- Version tagging
+
+## Project Status
+Practice in progress.
