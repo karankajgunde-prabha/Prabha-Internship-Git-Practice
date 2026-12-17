@@ -35,3 +35,10 @@ Practice in progress.
 
 ## Git Learning
 I learned how to create a repository and clone it to my local computer.
+
+
+
+
+
+## Branch Practice
+I created a separate feature branch to practice Git branching.
