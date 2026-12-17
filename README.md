@@ -26,3 +26,12 @@ To understand version control and learn how to manage projects using Git and Git
 
 ## Project Status
 Practice in progress.
+
+
+
+
+
+
+
+## Git Learning
+I learned how to create a repository and clone it to my local computer.
